@@ -124,7 +124,7 @@
 
     <div class="chat">
       <div class="chat-hd">
-        <div><div class="t">AlexAI Realty 专属顾问</div><div class="s">尔湾 · 橙县房产 · 秒回</div></div>
+        <div><div class="t">高艳的助理</div><div class="s">尔湾 · 橙县新房 · 秒回 · 高艳本人跟进</div></div>
         <span class="dot">● 在线</span>
       </div>
       <div id="msgs" class="msgs"></div>
@@ -138,7 +138,7 @@
         <textarea id="txt" rows="1" placeholder="问问尔湾房价、学区、买房流程…"></textarea>
         <button id="send" class="sbtn" aria-label="发送"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 11l18-8-8 18-2-7-8-3z" fill="#1f2a44"/></svg></button>
       </div>
-      <div class="chat-ft">AlexAI Realty · 稍后由持牌经纪人亲自跟进</div>
+      <div class="chat-ft">高艳 Gao Yan · CA DRE# 01982907 · IRN Realty · 助理先答，高艳本人亲自跟进</div>
     </div>
 
     <div class="alt">
@@ -250,7 +250,7 @@
   }
   function me(t){history.push({role:"me",text:t});render();}
   function bot(t){history.push({role:"bot",text:t});render();}
-  bot("您好！我是加州地产经纪人 GAO YAN，想在尔湾、橙县买房或卖房，都可以直接问我——房价、学区、流程都行。请问有什么可以帮您？");
+  bot("您好，这里是高艳（Gao Yan，CA DRE# 01982907，IRN Realty）的助理。我可以先帮您解答尔湾、橙县新房、学区、买房流程方面的一般问题，并安排高艳本人跟进。请问您想了解哪方面？");
 
   function doSend(v){
     if(!v||busy)return;
@@ -261,7 +261,7 @@
       body:JSON.stringify({message:v,history:hist,external_userid:sid,utm_source:SRC.utm_source,utm_medium:SRC.utm_medium,utm_campaign:SRC.utm_campaign,utm_content:SRC.utm_content,src:SRC.src,referrer:SRC.referrer,page_url:SRC.page_url})})
     .then(function(r){return r.json();})
     .then(function(d){busy=false;send.disabled=false;bot((d&&d.reply)?d.reply:"不好意思，我这边稍微卡了一下，您方便再说一遍吗？");})
-    .catch(function(){busy=false;send.disabled=false;bot("网络好像有点问题，您可以稍后再试，或直接加微信/电话联系我们。");});
+    .catch(function(){busy=false;send.disabled=false;bot("网络好像有点问题，您可以稍后再试，或直接加微信/电话联系高艳。");});
   }
   function sendBox(){var v=txt.value.trim();txt.value="";txt.style.height="auto";doSend(v);}
   send.onclick=sendBox;
