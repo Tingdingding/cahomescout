@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>尔湾 · 橙县华人买房卖房 | 秒回咨询 + 持牌经纪人 Gao Yan</title>
+<meta name="description" content="在尔湾、橙县买房卖房？专属顾问秒回，专业解答学区、房价、买房流程；或直接加微信/电话联系持牌经纪人 Gao Yan（DRE 01982907）。">
+<style>
+  :root{--navy:#1f3a5f;--navy2:#0f1b30;--gold:#c9a227;--ink:#1f2a44;--grey:#5b6473;--line:#e6ebf3;--wechat:#07c160;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 18px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:none;border-radius:11px;font-size:15px;font-weight:700;cursor:pointer;padding:12px 20px;transition:.15s}
+  .btn-gold{background:var(--gold);color:var(--navy2)}
+  .btn-gold:hover{filter:brightness(1.05)}
+  .btn-wechat{background:var(--wechat);color:#fff}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+  /* header */
+  header{position:sticky;top:0;z-index:60;background:var(--navy);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.06)}
+  .hd{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:8px 0}
+  .brand{font-size:13.5px;font-weight:800;letter-spacing:.2px;line-height:1.3}
+  .brand span{color:var(--gold)}
+  .hd-call{font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.12);padding:7px 13px;border-radius:9px;flex-shrink:0;white-space:nowrap}
+  @media(min-width:520px){.brand{font-size:16px}}
+  /* hero */
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:34px 0 40px}
+  .eyebrow{display:inline-block;background:rgba(201,162,39,.16);color:var(--gold);border:1px solid rgba(201,162,39,.4);font-size:12.5px;font-weight:700;letter-spacing:.5px;padding:4px 12px;border-radius:20px;margin-bottom:14px}
+  .hero h1{font-size:27px;line-height:1.32;font-weight:800;margin-bottom:12px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero .sub{font-size:15.5px;color:#c7d2e4;margin-bottom:14px}
+  .hero .trust{font-size:13px;color:#9fb0cc;display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:4px}
+  .hero .trust b{color:#e7d9a8;font-weight:600}
+  @media(min-width:760px){.hero h1{font-size:36px}.hero .sub{font-size:17px}}
+  /* chat */
+  .chat{background:#fff;border-radius:16px;box-shadow:0 22px 55px rgba(0,0,0,.3);margin-top:22px;overflow:hidden}
+  .chat-hd{background:var(--navy);color:#fff;padding:13px 16px;display:flex;justify-content:space-between;align-items:center}
+  .chat-hd .t{font-weight:700}
+  .chat-hd .s{font-size:12px;color:#a9b7d0;margin-top:2px}
+  .chat-hd .dot{font-size:12px;color:#7ee0a8}
+  .msgs{height:340px;overflow-y:auto;padding:16px;background:#f6f8fc;display:flex;flex-direction:column;gap:10px}
+  .row{display:flex;max-width:88%}
+  .row.me{align-self:flex-end}.row.bot{align-self:flex-start}
+  .b{padding:10px 13px;border-radius:14px;font-size:14.5px;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+  .row.me .b{background:var(--navy);color:#fff;border-bottom-right-radius:4px}
+  .row.bot .b{background:#fff;color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:4px}
+  .typing{align-self:flex-start;color:#8a93a6;font-size:13px;padding:2px 6px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px 0}
+  .chip{background:#eef2fb;color:var(--navy);border:1px solid #dbe3f2;border-radius:16px;padding:6px 12px;font-size:13px;cursor:pointer}
+  .chip:active{background:var(--navy);color:#fff}
+  .inbar{display:flex;align-items:flex-end;gap:8px;padding:12px}
+  .inbar textarea{flex:1;border:1px solid #d6ddec;border-radius:12px;padding:11px 13px;font-size:15px;resize:none;max-height:96px;font-family:inherit;outline:none}
+  .inbar textarea:focus{border-color:var(--navy)}
+  .inbar .sbtn{background:var(--gold);border:none;border-radius:11px;width:46px;height:46px;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
+  .inbar .sbtn:disabled{opacity:.5}
+  .chat-ft{text-align:center;font-size:11.5px;color:#9aa3b5;padding:5px 8px 12px}
+  /* alt contact under hero */
+  .alt{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px}
+  .alt .t{color:#c7d2e4;font-size:13.5px}
+  /* sections */
+  .sec{padding:44px 0}
+  .sec h2{text-align:center;font-size:23px;font-weight:800;color:var(--navy);margin-bottom:24px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(min-width:720px){.grid{grid-template-columns:repeat(4,1fr)}}
+  .card{border:1px solid var(--line);border-radius:12px;padding:18px 14px;text-align:center}
+  .card .ic{font-size:24px;margin-bottom:7px}
+  .card h3{font-size:15px;color:var(--navy);margin-bottom:5px}
+  .card p{font-size:13px;color:var(--grey)}
+  /* about */
+  .about{background:#f6f8fc}
+  .about .box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 22px}
+  .about h2{text-align:left;font-size:21px;color:var(--navy);margin-bottom:10px}
+  .about p{font-size:14.5px;color:var(--grey);margin-bottom:8px}
+  .about .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .about .tag{background:#eef2fb;color:var(--navy);border-radius:14px;padding:4px 11px;font-size:12.5px}
+  /* faq */
+  .faq details{border:1px solid var(--line);border-radius:10px;padding:0;margin-bottom:10px;overflow:hidden}
+  .faq summary{padding:14px 16px;font-size:15px;font-weight:600;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--gold);font-size:20px}
+  .faq details[open] summary::after{content:"−"}
+  .faq .a{padding:0 16px 14px;font-size:14px;color:var(--grey)}
+  .faq .ask{color:var(--gold);font-weight:700;cursor:pointer}
+  /* sticky mobile bar */
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;border-top:1px solid var(--line);display:flex;box-shadow:0 -4px 18px rgba(0,0,0,.08)}
+  .bar a,.bar button{flex:1;border:none;background:none;padding:11px 4px 12px;font-size:12.5px;font-weight:700;color:var(--navy);display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
+  .bar .ic{font-size:19px}
+  .bar .mid{background:var(--gold);color:var(--navy2)}
+  body{padding-bottom:64px}
+  @media(min-width:760px){.bar{display:none}body{padding-bottom:0}}
+  /* modal */
+  .mask{position:fixed;inset:0;background:rgba(15,27,48,.6);z-index:90;display:none;align-items:center;justify-content:center;padding:20px}
+  .mask.on{display:flex}
+  .modal{background:#fff;border-radius:16px;max-width:320px;width:100%;padding:24px;text-align:center}
+  .modal h3{color:var(--navy);font-size:18px;margin-bottom:14px}
+  .modal img{width:200px;height:200px;object-fit:contain;border:1px solid var(--line);border-radius:10px}
+  .modal .wid{margin-top:12px;font-size:15px;color:var(--ink)}
+  .modal .wid b{color:var(--wechat)}
+  .modal .close{margin-top:16px;color:var(--grey);font-size:14px;cursor:pointer}
+  footer{background:var(--navy2);color:#9fb0cc;padding:22px 0;font-size:12.5px;text-align:center;line-height:1.7}
+  footer b{color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <div class="brand">加州地产经纪人 GAO YAN，<span>帮您找到最适合的家！</span></div>
+    <a class="hd-call" href="tel:+19494183215" onclick="logEvent('phone')">📞 949-418-3215</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">尔湾 · 橙县 · 华人地产</span>
+    <h1>在尔湾、橙县买房卖房？<br>直接问，<em>秒回</em>、专业、免费</h1>
+    <p class="sub">学区、房价、买房流程——任何问题都能直接问。高意向由持牌经纪人 Gao Yan 亲自跟进。</p>
+    <div class="trust">
+      <span>🏅 持牌经纪人 <b>Gao Yan · DRE 01982907</b></span>
+      <span>📍 深耕橙县 · 圣盖博谷</span>
+      <span>⚡ 7×24 秒回</span>
+    </div>
+
+    <div class="chat">
+      <div class="chat-hd">
+        <div><div class="t">高艳的助理</div><div class="s">尔湾 · 橙县新房 · 秒回 · 高艳本人跟进</div></div>
+        <span class="dot">● 在线</span>
+      </div>
+      <div id="msgs" class="msgs"></div>
+      <div class="chips" id="chips">
+        <span class="chip">尔湾学区房大概多少钱？</span>
+        <span class="chip">尔湾哪几个高中最好？</span>
+        <span class="chip">第一次买房，流程是怎样的？</span>
+        <span class="chip">我想约看房</span>
+      </div>
+      <div class="inbar">
+        <textarea id="txt" rows="1" placeholder="问问尔湾房价、学区、买房流程…"></textarea>
+        <button id="send" class="sbtn" aria-label="发送"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 11l18-8-8 18-2-7-8-3z" fill="#1f2a44"/></svg></button>
+      </div>
+      <div class="chat-ft">高艳 Gao Yan · CA DRE# 01982907 · IRN Realty · 助理先答，高艳本人亲自跟进</div>
+    </div>
+
+    <div class="alt">
+      <span class="t">更想直接联系？</span>
+      <button class="btn btn-wechat" onclick="openWeChat()">💬 加微信</button>
+      <a class="btn btn-gold" href="tel:+19494183215" onclick="logEvent('phone')">📞 打电话</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>为什么先问我们</h2>
+    <div class="grid">
+      <div class="card"><div class="ic">⚡</div><h3>秒回不等待</h3><p>深夜有问题也立刻专业解答，不用等第二天。</p></div>
+      <div class="card"><div class="ic">🎓</div><h3>熟悉本地学区</h3><p>尔湾、阿卡迪亚、圣马力诺各区学区房了如指掌。</p></div>
+      <div class="card"><div class="ic">📋</div><h3>全程可问</h3><p>看房、贷款预批、过户，每一步都能问清楚。</p></div>
+      <div class="card"><div class="ic">🤝</div><h3>真人接手</h3><p>认真买房的，持牌经纪人 Gao Yan 亲自带看、跟进。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec about">
+  <div class="wrap">
+    <div class="box">
+      <h2>关于我们</h2>
+      <p>AlexAI Realty · 持牌经纪人 <b>Gao Yan（DRE: 01982907）</b>，深耕南加州橙县与圣盖博谷华人地产市场，专精优质学区房与高性价比投资房，也做商业地产。</p>
+      <p>服务区域：尔湾(Irvine)、森林湖(Lake Forest)、新港海岸(Newport Coast)、阿卡迪亚(Arcadia)、圣马力诺(San Marino)、钻石吧(Diamond Bar)、核桃(Walnut)、罗兰岗(Rowland Heights) 等。</p>
+      <div class="tags"><span class="tag">持牌 Broker</span><span class="tag">华人客户</span><span class="tag">学区房</span><span class="tag">投资房</span><span class="tag">商业地产</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq">
+  <div class="wrap">
+    <h2>常见问题</h2>
+    <details><summary>尔湾学区房大概什么价位？</summary><div class="a">价格范围较广，取决于社区、房型、大小和房龄。<span class="ask" onclick="ask('尔湾学区房大概多少钱？')">→ 直接问</span></div></details>
+    <details><summary>我是第一次买房，完全不懂流程</summary><div class="a">主要是：需求与预算 → 贷款预批 → 看房 → 下 offer → 检查估价 → 过户。<span class="ask" onclick="ask('我第一次买房，能讲讲流程吗？')">→ 详细了解</span></div></details>
+    <details><summary>我想卖房，怎么估价？</summary><div class="a">需结合最新成交数据和房屋情况做专业评估。<span class="ask" onclick="ask('我想卖房，怎么估价？')">→ 立即咨询 / 约估价</span></div></details>
+    <details><summary>可以直接约看房吗？</summary><div class="a">可以，认真购房的由 Gao 经纪人亲自安排。<span class="ask" onclick="ask('我想约看房')">→ 现在约</span></div></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>AlexAI Realty</b> · Gao Yan · 持牌经纪人 DRE 01982907 · Irvine, CA<br>
+    📞 949-418-3215 · 微信 usa-home2<br>
+    © 2026 AlexAI Realty. 本页信息仅供参考，具体以持牌经纪人正式说明为准。
+  </div>
+</footer>
+
+<!-- 移动端常驻 CTA 条 -->
+<div class="bar">
+  <button onclick="scrollChat()"><span class="ic">💬</span>咨询</button>
+  <button class="mid" onclick="openWeChat()"><span class="ic">➕</span>加微信</button>
+  <a href="tel:+19494183215" onclick="logEvent('phone')"><span class="ic">📞</span>打电话</a>
+</div>
+
+<!-- 微信弹窗 -->
+<div class="mask" id="wxmask" onclick="if(event.target===this)closeWeChat()">
+  <div class="modal">
+    <h3>加微信咨询</h3>
+    <img src="images/qr_wechat.png" alt="微信二维码" onerror="this.style.display='none'">
+    <div class="wid">微信号：<b>usa-home2</b></div>
+    <div style="font-size:13px;color:#8a93a6;margin-top:6px">长按二维码添加，或搜索微信号</div>
+    <div class="close" onclick="closeWeChat()">关闭</div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var CHAT_URL="https://primary-production-766d4.up.railway.app/webhook/shouxiang-irvine-cn";
+  var EVENT_URL="https://primary-production-766d4.up.railway.app/webhook/shouxiang-direct-event";
+  var $=function(id){return document.getElementById(id);};
+  var msgs=$("msgs"),txt=$("txt"),send=$("send"),chips=$("chips");
+  var history=[],busy=false;
+
+  // 来源归因
+  var SRC=(function(){
+    try{var s=JSON.parse(localStorage.getItem("alx_src")||"null");if(s)return s;}catch(e){}
+    var q=new URLSearchParams(location.search);
+    var s={utm_source:q.get("utm_source")||"",utm_medium:q.get("utm_medium")||"",utm_campaign:q.get("utm_campaign")||"",utm_content:q.get("utm_content")||"",src:q.get("src")||q.get("v")||"",referrer:document.referrer||"",page_url:location.href||""};
+    if(!s.utm_source&&s.referrer){try{s.utm_source=new URL(s.referrer).hostname.replace(/^www\./,"");}catch(e){}}
+    if(!s.utm_source)s.utm_source="direct";
+    try{localStorage.setItem("alx_src",JSON.stringify(s));}catch(e){}
+    return s;
+  })();
+  var sid=localStorage.getItem("alx_sid");
+  if(!sid){sid="web_"+Date.now()+"_"+Math.random().toString(36).slice(2,7);try{localStorage.setItem("alx_sid",sid);}catch(e){}}
+
+  // 直接联系事件归因（独立事件工作流，不碰主流程）
+  window.logEvent=function(channel){
+    try{
+      var payload=JSON.stringify({channel:channel,external_userid:sid,utm_source:SRC.utm_source,utm_content:SRC.utm_content,utm_campaign:SRC.utm_campaign,src:SRC.src,referrer:SRC.referrer,page_url:SRC.page_url});
+      if(navigator.sendBeacon){navigator.sendBeacon(EVENT_URL,new Blob([payload],{type:"application/json"}));}
+      else{fetch(EVENT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:payload,keepalive:true});}
+    }catch(e){}
+  };
+  window.openWeChat=function(){logEvent('wechat');$("wxmask").classList.add("on");};
+  window.closeWeChat=function(){$("wxmask").classList.remove("on");};
+  window.scrollChat=function(){window.scrollTo({top:0,behavior:"smooth"});setTimeout(function(){txt.focus();},400);};
+  window.ask=function(q){window.scrollTo({top:0,behavior:"smooth"});setTimeout(function(){doSend(q);},450);};
+
+  function render(){
+    msgs.innerHTML="";
+    history.forEach(function(m){var r=document.createElement("div");r.className="row "+m.role;var b=document.createElement("div");b.className="b";b.textContent=m.text;r.appendChild(b);msgs.appendChild(r);});
+    if(busy){var t=document.createElement("div");t.className="typing";t.textContent="正在输入…";msgs.appendChild(t);}
+    msgs.scrollTop=msgs.scrollHeight;
+  }
+  function me(t){history.push({role:"me",text:t});render();}
+  function bot(t){history.push({role:"bot",text:t});render();}
+  bot("您好，这里是高艳（Gao Yan，CA DRE# 01982907，IRN Realty）的助理。我可以先帮您解答尔湾、橙县新房、学区、买房流程方面的一般问题，并安排高艳本人跟进。请问您想了解哪方面？");
+
+  function doSend(v){
+    if(!v||busy)return;
+    me(v);
+    var hist=history.slice(0,-1).map(function(m){return (m.role==="me"?"客户：":"助理：")+m.text;}).join("\n");
+    busy=true;send.disabled=true;render();
+    fetch(CHAT_URL,{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({message:v,history:hist,external_userid:sid,utm_source:SRC.utm_source,utm_medium:SRC.utm_medium,utm_campaign:SRC.utm_campaign,utm_content:SRC.utm_content,src:SRC.src,referrer:SRC.referrer,page_url:SRC.page_url})})
+    .then(function(r){return r.json();})
+    .then(function(d){busy=false;send.disabled=false;bot((d&&d.reply)?d.reply:"不好意思，我这边稍微卡了一下，您方便再说一遍吗？");})
+    .catch(function(){busy=false;send.disabled=false;bot("网络好像有点问题，您可以稍后再试，或直接加微信/电话联系高艳。");});
+  }
+  function sendBox(){var v=txt.value.trim();txt.value="";txt.style.height="auto";doSend(v);}
+  send.onclick=sendBox;
+  txt.addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendBox();}});
+  txt.addEventListener("input",function(){txt.style.height="auto";txt.style.height=Math.min(txt.scrollHeight,96)+"px";});
+  chips.addEventListener("click",function(e){if(e.target.classList.contains("chip"))doSend(e.target.textContent.trim());});
+})();
+</script>
+</body>
+</html>
